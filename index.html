@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator Component</title>
+    <meta name="description" content="A dynamic age calculator driven by Flatpickr and Luxon packages.">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="wrapper">
+        <div class="calculator-card">
+            <h1 class="card-title">Age Calculator</h1>
+            
+            <form id="age-form" novalidate>
+                <div class="input-group">
+                    <label for="birth-date" class="input-label">Enter your birth date:</label>
+                    <div class="input-wrapper" id="date-input-wrapper">
+                        <input 
+                            type="text" 
+                            id="birth-date" 
+                            placeholder="DD/MM/YYYY"
+                            data-input
+                        >
+                        <button type="button" id="calendar-trigger-btn" class="icon-trigger" aria-label="Open Calendar" data-toggle>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </button>
+                    </div>
+                    <span class="error-message" id="error-text" aria-live="polite"></span>
+                </div>
+                <button type="submit" class="calc-btn">Calculate</button>
+            </form>
+
+            <div class="result-message-area" id="result-message-area">
+                <p id="age-result-text"></p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="project-footer">
+        <p>&copy; 2026 HTML, CSS & Javascript Project. For personal use only.</p>
+        <p class="credit-text">Inspired by the roadmap.sh component engineering tracks.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3.4.4/build/global/luxon.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
